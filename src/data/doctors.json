@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Aisha Mehta",
+    "specialization": "Cardiology",
+    "experience": 12,
+    "avatar": "AM",
+    "rating": 4.9,
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Dr. Rohan Verma",
+    "specialization": "Neurology",
+    "experience": 8,
+    "avatar": "RV",
+    "rating": 4.7,
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Dr. Priya Sharma",
+    "specialization": "Pediatrics",
+    "experience": 10,
+    "avatar": "PS",
+    "rating": 4.8,
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Dr. Arjun Kapoor",
+    "specialization": "Orthopedics",
+    "experience": 15,
+    "avatar": "AK",
+    "rating": 4.6,
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Dr. Sneha Iyer",
+    "specialization": "Dermatology",
+    "experience": 6,
+    "avatar": "SI",
+    "rating": 4.8,
+    "available": true
+  },
+  {
+    "id": 6,
+    "name": "Dr. Vikram Nair",
+    "specialization": "General Medicine",
+    "experience": 20,
+    "avatar": "VN",
+    "rating": 4.9,
+    "available": true
+  },
+  {
+    "id": 7,
+    "name": "Dr. Kavya Reddy",
+    "specialization": "Gynecology",
+    "experience": 11,
+    "avatar": "KR",
+    "rating": 4.7,
+    "available": true
+  },
+  {
+    "id": 8,
+    "name": "Dr. Manish Gupta",
+    "specialization": "Ophthalmology",
+    "experience": 9,
+    "avatar": "MG",
+    "rating": 4.5,
+    "available": true
+  }
+]
